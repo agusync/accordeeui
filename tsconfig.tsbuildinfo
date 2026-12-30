@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/AgentIcon.tsx","./src/components/AppShell.tsx","./src/components/ThemeContext.tsx","./src/data/accordeeData.ts","./src/pages/AppLibraryPage.tsx","./src/pages/AskRunePage.tsx","./src/pages/DashboardPage.tsx","./src/pages/SettingsPage.tsx","./src/pages/WorkspacePage.tsx"],"version":"5.9.3"}
